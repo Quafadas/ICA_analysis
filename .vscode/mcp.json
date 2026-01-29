@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "ICA_analysis-metals": {
+      "url": "http://localhost:49311/mcp",
+      "type": "http"
+    }
+  }
+}

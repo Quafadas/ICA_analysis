@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "icaAnalysis",
+      "mainClass": "icaAnalysis",
+      "buildTarget": "file:/Users/simon/Code/ICA_analysis/.scala-build/?id=ICA_analysis_337449f7d1",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    }
+  ]
+}

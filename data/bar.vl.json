@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "A simple bar chart with embedded data.",
+  "title": "Bar Chart",
+  "width": "container",
+  "height": "container",
+  "data": {
+    "values": [
+      {"year": "2024", "count": 28}, {"year": "2023", "count": 55}
+    ]
+  },
+  "mark": {"type": "bar", "tooltip": {"content": "data"}},
+  "encoding": {
+    "x": {"field": "year", "type": "temporal", "timeUnit": "year", "axis": {"labelAngle": 0}, "bandPosition": 0},
+    "y": {"field": "count", "type": "quantitative"}
+  }
+}
