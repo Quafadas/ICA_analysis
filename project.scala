@@ -32,13 +32,12 @@ type InterestingCols = (
 
 type Data = Vector[(`CAT Name`: String, `Event Name`: String, date: String, Year: Int, Type: String, amount: Double, normalisedAmount: Double, NormalisationFactor: Double, OriginaLoss: String, NormLoss: String)]
 
-@main def icaAnalysis =
+@main def icaAnalysis(startYear: Int = 2005) =
 
   /** Parameters
     */
   val threshold = 700e6
   val rollingAverageWindow = 5
-  val startYear = 2005
   val calibrationPeriod = (startYear to 2025).toSet
   val nitrs = 10000
   val filterNotPeril = "Cyclone"
