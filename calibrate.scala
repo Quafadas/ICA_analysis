@@ -26,7 +26,7 @@ def calibrate(eventData: Data, calibrationPeriod: Set[Int], rollingAverageWindow
 
   val allCounts = (counts ++ missingCounts).sortBy(_.year.toInt)
   val samples = allCounts.map(_.count).toArray
-  val (mean, variance) = samples.meanAndVariance
+  val mv = samples.meanAndVariance
 
 
   val annualAmouts = (eventData
@@ -52,7 +52,7 @@ def calibrate(eventData: Data, calibrationPeriod: Set[Int], rollingAverageWindow
     annualAmouts.ptbln
     rollingAverages.ptbln
     println(
-      "Dispersion Check : " + f"mean = $mean%.2f, variance = $variance%.2f  variance / mean = ${variance / mean}%.2f"
+      "Dispersion Check : " + f"mean = ${mv.mean}%.2f, variance = ${mv.variance}%.2f  variance / mean = ${mv.variance / mv.mean}%.2f"
     )
   val stemPlot = VegaPlot.fromResource("stemPlot.vl.json")
   val br = VegaPlot.fromResource("bar.vl.json")
@@ -118,7 +118,7 @@ def calibrate(eventData: Data, calibrationPeriod: Set[Int], rollingAverageWindow
   // val pickandPlot = PickandsEstimator.pickandsPlot(eventSamples, 3)
   // pickandPlot.plotPickands
 
-  val sev = Mixed.fromValues(eventSamples, 1.5e9, 2 )
+  val sev = Mixed.fromValues(eventSamples, 1.75e9, 2 )
 
   sev.plotLogLogVsSample(eventSamples, threshold)
 

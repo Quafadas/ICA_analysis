@@ -9,7 +9,7 @@ import viz.PlotTargets.doNothing
 
 object Setup:
   def readData(threshold: Double, startYear: Int, filterNotPeril: String) =
-    val xl = Excel.resource("ICA-Historical-Normalised-Catastrophe-Master-Updated-October-2025.xlsx", "ICA_DETAILED_HISTORICAL_CATASTR", "A11:W751", TypeInferrer.FromAllRows)
+    val xl = Excel.resource("ICA-Historical-Normalised-Catastrophe-2026_10.xlsx", "ICA_DETAILED_HISTORICAL_CATASTR", "A11", TypeInferrer.FromAllRows)
 
     val data = xl
       .toVector
