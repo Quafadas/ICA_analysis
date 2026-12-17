@@ -1,7 +1,7 @@
 //> using scala 3.10.1
 
-//> using dep io.github.quafadas::scautable::0.0.49
-//> using dep io.github.quafadas::dedav4s::0.11.1
+//> using dep io.github.quafadas::scautable-almond::0.0.49
+//> using dep io.github.quafadas::dedav4s_notebook::0.11.1
 //> using dep io.github.quafadas::vecxt_re::0.0.46
 
 //> using javaOpt "--add-modules=jdk.incubator.vector"
